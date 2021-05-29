@@ -22,6 +22,7 @@ Here's a summary of what everything does (top to bottom):
 | **>** `dip_config` 	| Options for dips/When to buy 	| *Array* 	|
 | **-->** `interval` 	| Interval in seconds to monitor % change 	| `int` 	|
 | **-->** `threshold` 	| Percentage threshold (MUST be positive) 	| `int` 	|
+| **-->** `stake` 	| Amount of quote asset to use when buying 	| `int` 	|
 | **-->** `mode` 	| How to treat dips 	| `string` 	|
 | **-->** `tiers[]` 	| Tiered percentages (MUST be positive)<br>Only used if `mode` is `tiered` 	| `int[]` 	|
 | **>** `discord` 	| Options for discord 	| *Array* 	|
