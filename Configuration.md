@@ -1,4 +1,7 @@
 # Configuration overview
+* [JSON data](#json-data)
+  + [Possible dip modes](#possible-dip-modes)
+  + [Explanations](#explanations)
 
 Any and all configuration is done in the file `configuration.json` which needs to be placed in the root folder.  
 (Where `bot.py` is)
