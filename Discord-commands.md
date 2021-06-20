@@ -3,8 +3,6 @@ This bot features some discord commands!
   - Shows this message
 - `nuke`
   - Completely nuke text channel.
-- `percentage`
-  - Get price change as percentage of specified ticker.  
 - `ping`
   - Have the bot confirm it's still alive.  
 - `reset`
