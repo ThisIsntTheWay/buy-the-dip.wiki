@@ -2,7 +2,8 @@ This bot features some discord commands!
 - `help`
   - Shows this message
 - `nuke`
-  - Completely nuke text channel.
+  - Completely nuke text channel.  
+    _Referred to by `channel` in the configuration JSON._
 - `ping`
   - Have the bot confirm it's still alive.  
 - `reset`
@@ -20,7 +21,7 @@ This bot features some discord commands!
 
 ### Note
 The `stop` command merely _halts_ the bot - it does not terminate the python process.  
-In this state, the bot will basically just stop checking for price changes.  
+In this state, the bot will just stop checking for price changes.  
 _`start` will resume the bot if it has been halted using `stop` before._
 
-Additionally, `start`, `stop` and `nuke` can only be used by an user with permission(s) to modify messages in the current channel.  
+Additionally, `start`, `stop` and `nuke` can only be used by an user with permission(s) to **modify messages** in the current channel.  
